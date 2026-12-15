@@ -2,7 +2,7 @@
 
 **A design-and-QA workflow for animated display banners.** Compose for the placement, capture the exported HTML in a real browser, and measure when the call to action is readable.
 
-[Watch the 6-second FUCINA vertical demo](media/fucina-vertical-demo.mp4)
+[Watch the 6-second FUCINA vertical demo](media/fucina-vertical-demo.mp4) · [Read the separate ORDITO timing comparison](#ordito--separate-qa-case)
 
 [![Final frame of the FUCINA Duo 300×600 layout: hammered copper teapot, headline and CTA.](media/fucina-poster.webp)](media/fucina-vertical-demo.mp4)
 
