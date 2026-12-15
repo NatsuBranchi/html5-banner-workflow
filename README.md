@@ -12,6 +12,14 @@ The copper teapot is the focal point. The vertical composition gives the product
 
 The workflow separates art direction, per-size layout, build, and browser validation. I use AI-assisted image and creative workflows where appropriate and check the actual deliverable rather than grading a still or a mock-up.
 
+## What I changed in the workflow
+
+The first ORDITO export passed the existing browser checks even though its CTA arrived at 3.0 s. The photo layout was not running the timing check. I made the production requirement explicit in two places: put timings in the brief, and run the same browser check on the exported HTML regardless of photo layout.
+
+- **Design target:** readable CTA by 1.5 s. A result between 1.5 and 2.0 s still passes the technical gate but needs review.
+- **Hard gate:** fail if the CTA appears after 2.0 s. Sample at 100 ms intervals. Compare the original and revised exports with the same check.
+- **Human review:** a pass does not prove that the visual idea or product is clear at actual banner size. Review the opening and final frame at 1×.
+
 ## ORDITO · separate QA case
 
 | Portfolio build | First readable CTA |
