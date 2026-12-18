@@ -1,6 +1,8 @@
 # HTML5 Banner Workflow
 
-**A design-and-QA workflow for animated display banners.** Compose for the placement, capture the exported HTML in a real browser, and measure when the call to action is readable.
+A creative QA workflow for animated display ads. Open one campaign in three sizes, then see how a browser timing check caught a late call to action in a separate campaign.
+
+[Start with the runnable Verdelume demo](demo/) · [Read the ZIP verifier](demo/verify_demo.py) · [See the ORDITO timing comparison](#ordito--separate-qa-case)
 
 [Watch the 6-second FUCINA vertical demo](media/fucina-vertical-demo.mp4) · [Read the separate ORDITO timing comparison](#ordito--separate-qa-case)
 

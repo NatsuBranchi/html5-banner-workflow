@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="ad.size" content="width=728,height=90">
+<title>Verdelume Limone 728x90</title>
+<!-- BUILD DEMO, non consegnabile: copy.approved: titolo, CTA e logo testuale non ancora approvati dal cliente | landingUrl: destinazione assente o fittizia (vuota) -->
+<script type="text/javascript">var clickTag = "";</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:728px;height:90px;overflow:hidden;background:#1C3125}
+#ad{position:relative;width:728px;height:90px;overflow:hidden;background:#1C3125;color:#F4EEDD;
+  font-family:"DM Sans",system-ui,sans-serif;--e:cubic-bezier(.22,.8,.24,1)}
+#exit{position:absolute;inset:0;display:block;color:inherit;text-decoration:none}
+.media{position:absolute;overflow:hidden;width:200px;height:90px}
+.media img{display:block;width:100%;height:100%;object-fit:cover}
+.ph{display:flex;align-items:center;justify-content:center;width:100%;height:100%;text-align:center;font-size:11px;line-height:1.3;
+  background:repeating-linear-gradient(45deg,#2E4D3B 0 8px,#1C3125 8px 16px);color:#F4EEDD}
+/* Regola comune: il bordo dell'immagine sfuma nel colore di sfondo, così un render con pavimento chiaro non crea una linea netta. */
+.media::after{content:"";position:absolute;pointer-events:none}
+.s300x600 .media::after{left:0;right:0;bottom:0;height:80px;background:linear-gradient(180deg,transparent,#1C3125)}
+.s300x250 .media::after{top:0;bottom:0;right:0;width:40px;background:linear-gradient(90deg,transparent,#1C3125)}
+.s728x90 .media::after{top:0;bottom:0;left:0;right:0;background:linear-gradient(90deg,#1C3125,transparent 22%,transparent 78%,#1C3125)}
+.veil{position:absolute;inset:0;background:#2E4D3B;transform:scaleY(0);transform-origin:50% 0}
+.copy{position:absolute;display:flex;flex-direction:column}
+.mid,.headline,.kind{display:block}
+.logo{position:absolute;font-family:"Fraunces",Georgia,serif;font-weight:600;letter-spacing:.04em;line-height:1}
+.headline{font-family:"Fraunces",Georgia,serif;font-weight:600;line-height:1.06;overflow-wrap:break-word}
+.kind{color:#BFD0C3;font-size:11px;line-height:1.3;font-weight:500}
+.cta{align-self:flex-start;display:inline-block;background:#F2CB3B;color:#1C3125;font-weight:600;
+  border-radius:999px;white-space:nowrap;line-height:1}
+
+/* 300x250: prodotto a sinistra, messaggio a destra */
+.s300x250 .media{left:0;top:0}
+.s300x250 .copy{left:140px;top:0;width:160px;height:250px;padding:44px 14px 16px 16px}
+.s300x250 .logo{left:156px;top:16px;font-size:15px}
+.s300x250 .mid{margin-top:auto;margin-bottom:auto}
+.s300x250 .headline{font-size:22px}
+.s300x250 .kind{margin-top:8px}
+.s300x250 .cta{font-size:12px;padding:9px 14px}
+
+/* 300x600: rivelazione verticale del prodotto, messaggio sotto */
+.s300x600 .media{left:0;top:0}
+.s300x600 .logo{top:18px;left:0;width:300px;text-align:center;font-size:20px}
+.s300x600 .copy{left:0;top:360px;width:300px;height:240px;padding:22px 24px 24px}
+.s300x600 .headline{font-size:30px}
+.s300x600 .kind{margin-top:10px;font-size:12px}
+.s300x600 .cta{margin-top:auto;font-size:14px;padding:11px 18px}
+
+/* 728x90: dettaglio del prodotto, il testo e la CTA hanno la precedenza */
+.s728x90 .logo{left:20px;top:0;height:90px;display:flex;align-items:center;font-size:22px}
+.s728x90 .media{left:118px;top:0}
+.s728x90 .veil{transform:scaleX(0);transform-origin:100% 50%}
+.s728x90 .copy{left:332px;top:0;width:396px;height:90px;padding-right:176px;justify-content:center}
+.s728x90 .headline{font-size:19px}
+.s728x90 .kind{margin-top:4px}
+.s728x90 .cta{position:absolute;right:20px;top:29px;font-size:12px;padding:10px 16px}
+
+/* Sequenza: rivelazione -> prodotto -> titolo e CTA. Lo stato finale è lo stile di base. */
+@keyframes veilY{from{transform:scaleY(1)}to{transform:scaleY(0)}}
+@keyframes veilX{from{transform:scaleX(1)}to{transform:scaleX(0)}}
+@keyframes dolly{from{transform:scale(1.12)}to{transform:scale(1)}}
+@keyframes rise{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+.veil{animation:veilY 1s var(--e) .25s both}
+.s728x90 .veil{animation-name:veilX}
+.media img,.media .ph{animation:dolly 2.6s var(--e) .25s both}
+.logo{animation:fade 0.5s var(--e) 0.1s both}
+.headline{animation:rise 0.6s var(--e) 1.9s both}
+.kind{animation:fade 0.5s var(--e) 2.3s both}
+.cta{animation:rise 0.45s var(--e) 2.7s both}
+
+
+
+
+
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+</head>
+<body>
+<div id="ad" class="s728x90" data-headline-max-lines="2">
+<a id="exit" aria-disabled="true" aria-label="Verdelume Limone: Assaggialo">
+<span class="media"><img src="img.jpg" alt="Bottiglia di tè freddo al limone con un limone intero e una fetta" width="200" height="90"><span class="veil"></span></span>
+<span class="logo">verdelume</span>
+<span class="copy"><span class="mid"><span class="headline">Il limone, appena spremuto.</span>
+<span class="kind">Limone · Tè freddo, 330 ml</span></span>
+<span class="cta">Assaggialo</span></span>
+</a>
+</div>
+</body>
+</html>
