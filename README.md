@@ -30,4 +30,4 @@ These are my own checks. Approval by an ad platform is a separate step, and thes
 
 I set the idea, the framing of each size and the rules for the checks, and built it with Claude Code. The scene was made in Blender on my own computer.
 
-Code: [MIT](LICENSE). Pictures and the ZESTA design: all rights reserved. Fonts: Anton and Manrope, SIL Open Font License, with their licences in `demo/fonts`.
+Code: [MIT](LICENSE). Pictures, texts and fonts have different terms: see [ASSETS.md](ASSETS.md).
