@@ -1,1 +1,20 @@
-<!doctype html><meta charset="utf-8"><title>Verdelume HTML5 demo</title><main><h1>Verdelume: HTML5 banner demo</h1><p>Fictional brand. Click exits disabled in these offline previews. Each preview opens in its own tab at the original design size.</p><ul><li><a href="300x250/" target="_blank" rel="noopener">300 × 250</a></li><li><a href="300x600/" target="_blank" rel="noopener">300 × 600</a></li><li><a href="728x90/" target="_blank" rel="noopener">728 × 90</a></li></ul></main>
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ZESTA, one campaign in three sizes | Nicolò Branchini</title>
+<meta name="description" content="Three live HTML5 banners for an invented soda: the same pour, recomposed for each ad size.">
+<link rel="stylesheet" href="fonts/fonts.css">
+<style>
+*{box-sizing:border-box;margin:0}body{background:#ead9ae;color:#1e4d33;font:700 18px/1.5 Manrope,sans-serif;padding:28px clamp(16px,4vw,56px) 48px}
+header{display:flex;flex-wrap:wrap;gap:16px 40px;justify-content:space-between;align-items:end;margin-bottom:32px}h1{font:400 clamp(44px,7vw,92px)/.95 Anton,sans-serif;text-transform:uppercase;max-width:9em}header p{max-width:30em}
+button{font:800 17px Manrope,sans-serif;background:#c2361f;color:#fff;border:0;border-radius:4px;min-height:48px;padding:0 22px;cursor:pointer;margin-top:12px}:focus-visible{outline:3px solid #1e4d33;outline-offset:3px}
+main{display:grid;grid-template-columns:300px 728px;grid-template-rows:auto 1fr;gap:36px 48px;justify-content:start}figure:first-child{grid-row:1/3}figure{min-width:0;overflow-x:auto}iframe{border:0;display:block;box-shadow:0 18px 34px -18px #5b3d10}figcaption{margin-top:10px}a{color:inherit}
+@media(max-width:1160px){main{grid-template-columns:minmax(0,1fr)}figure:first-child{grid-row:auto}}
+</style></head><body>
+<header><h1>One pour, three sizes</h1><div><p>ZESTA is an invented soda. These are three working HTML banners: the can keeps pouring in all of them, and each size has its own framing and text layout.</p><button type="button">Play again</button></div></header>
+<main>
+<figure><iframe src="300x600/" width="300" height="600" title="ZESTA banner, 300 by 600"></iframe><figcaption>300 × 600</figcaption></figure>
+<figure><iframe src="728x90/" width="728" height="90" title="ZESTA banner, 728 by 90"></iframe><figcaption>728 × 90</figcaption></figure>
+<figure><iframe src="300x250/" width="300" height="250" title="ZESTA banner, 300 by 250"></iframe><figcaption>300 × 250</figcaption></figure>
+</main>
+<script>document.querySelector('button').onclick=()=>document.querySelectorAll('iframe').forEach(f=>f.contentWindow.location.reload())</script>
+</body></html>
